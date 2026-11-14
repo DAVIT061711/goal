@@ -1,0 +1,10 @@
+/* 4 */
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: brown;
+    transition: delay 1s;
+}
+.box:hover{
+    transform: scale(1.5);
+}

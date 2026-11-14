@@ -1,0 +1,12 @@
+/* 6 */
+.box-6 {
+  width: 140px;
+  height: 140px;
+  background-color: #e67e22;
+  transition: 1s;
+  transition-delay: 1s;
+}
+
+.box-6:hover {
+  transform: scale(1.5) translateY(-100px);
+}

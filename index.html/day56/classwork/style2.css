@@ -1,0 +1,10 @@
+/* 2 */
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    transition: 2s;
+}
+.box:hover{
+    transform: translate(50px);
+}

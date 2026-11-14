@@ -1,0 +1,12 @@
+/* 4 */
+.box-4 {
+  width: 150px;
+  height: 220px;
+  background-color: #f1c40f;
+  transform-origin: center;
+  transition: 2s;
+}
+
+.box-4:hover {
+  transform: rotate(180deg) scale(1.2);
+}

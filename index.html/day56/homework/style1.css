@@ -1,0 +1,11 @@
+/* 1 */
+.box-1 {
+  width: 200px;
+  height: 100px;
+  background-color: #3498db;
+  transition: 2s;
+}
+
+.box-1:hover {
+  transform: scale(1.5) translateX(50px) rotate(30deg);
+}
