@@ -1,0 +1,37 @@
+.parent{
+    background-color:hsl(30, 18%, 87%) ;
+    
+
+
+}
+.photo{
+    width: 700px;
+    height: 400px;
+    align-items: center;
+    background-color:white ;
+    
+}
+.recipe{
+    display: grid;
+    grid-template-columns:repeat(2,-1fr) ;
+    grid-template-rows: repeat(1,1fr);
+    justify-content: center;
+    align-items: center;
+
+    
+
+}
+h3{
+    color: hsl(332, 51%, 32%);
+}
+h2{
+    color:  hsl(14, 45%, 36%);
+}
+.nutrition{
+    display: grid;
+    grid-template-rows: auto;
+    
+}
+h4{
+    color: hsl(332, 51%, 32%);
+}
